@@ -1,5 +1,4 @@
 Welcome to the myWiki wiki!
-1. C++ 
 
 ## CMake
 on crée un dossier avec le CMakeLists.txt adapté au nom de notre projet, on crée 		  un dossier Build, et un fichier cpp vierge. 
