@@ -14,7 +14,18 @@ Welcome to the myWiki wiki!
 ###
 ##3. Javascript
 
- A. [AngularJS](https://github.com/alexattia/myWiki/wiki/A.-AngularJS)
+ A. [AngularJS](https://github.com/alexattia/myWiki/wiki/3.A.-AngularJS)
 
- B. [ReactJS](https://github.com/alexattia/myWiki/wiki/B.-ReactJS)
+ B. [ReactJS](https://github.com/alexattia/myWiki/wiki/3.B.-ReactJS)
+
+##4.[HTML](https://github.com/alexattia/myWiki/wiki/4.-HTML)
+
+##5.[CSS](https://github.com/alexattia/myWiki/wiki/5.-CSS)
+
+##6.[Git](https://github.com/alexattia/myWiki/wiki/6.-Git)
+
+##7.[HTTP](https://github.com/alexattia/myWiki/wiki/7.-HTTP)
+
+##8.[NPM](https://github.com/alexattia/myWiki/wiki/8.-NPM)
+
 
