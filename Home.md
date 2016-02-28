@@ -11,8 +11,8 @@ Welcome to the myWiki wiki!
  C. [Boucles et structures](https://github.com/alexattia/myWiki/wiki/2.-Python#3-boucles-et-structures)
 
  D. [Module](https://github.com/alexattia/myWiki/wiki/2.-Python#4-module--numpy-et-matplotlib)
-###
-##3. [Javascript](#https://github.com/alexattia/myWiki/wiki/3.-Javascript)
+
+##3. [Javascript](https://github.com/alexattia/myWiki/wiki/3.-Javascript)
 
  A. [AngularJS](https://github.com/alexattia/myWiki/wiki/3.A.-AngularJS)
 
