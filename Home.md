@@ -18,14 +18,16 @@ Welcome to the myWiki wiki!
 
  B. [ReactJS](https://github.com/alexattia/myWiki/wiki/3.B.-ReactJS)
 
-##4.[HTML](https://github.com/alexattia/myWiki/wiki/4.-HTML)
+##4.[Torch](https://github.com/alexattia/myWiki/wiki/4.-Torch)
 
-##5.[CSS](https://github.com/alexattia/myWiki/wiki/5.-CSS)
+##5.[HTML](https://github.com/alexattia/myWiki/wiki/5.-HTML)
 
-##6.[Git](https://github.com/alexattia/myWiki/wiki/6.-Git)
+##6.[CSS](https://github.com/alexattia/myWiki/wiki/6.-CSS)
 
-##7.[HTTP](https://github.com/alexattia/myWiki/wiki/7.-HTTP)
+##7.[Git](https://github.com/alexattia/myWiki/wiki/7.-Git)
 
-##8.[NPM](https://github.com/alexattia/myWiki/wiki/8.-NPM)
+##8.[HTTP](https://github.com/alexattia/myWiki/wiki/8.-HTTP)
+
+##9.[NPM](https://github.com/alexattia/myWiki/wiki/9.-NPM)
 
 
