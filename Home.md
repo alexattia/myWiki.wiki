@@ -20,6 +20,12 @@ Welcome to the myWiki wiki!
 
 ##4.[Torch](https://github.com/alexattia/myWiki/wiki/4.-Torch)
 
+ A. [Syntax](https://github.com/alexattia/myWiki/wiki/4.-Torch#syntax)
+
+ B. [Tensors](https://github.com/alexattia/myWiki/wiki/4.-Torch#tensors)
+
+ C. [Neural Network](https://github.com/alexattia/myWiki/wiki/4.-Torch#neural-network)
+
 ##5.[HTML](https://github.com/alexattia/myWiki/wiki/5.-HTML)
 
 ##6.[CSS](https://github.com/alexattia/myWiki/wiki/6.-CSS)
