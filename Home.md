@@ -12,6 +12,10 @@ Welcome to the myWiki wiki!
 
  D. [Module](https://github.com/alexattia/myWiki/wiki/2.-Python#4-module--numpy-et-matplotlib)
 
+ E. [Pandas](https://github.com/alexattia/myWiki/wiki/2.-Python#5-pandas)
+
+ F. [Scikit Learn](https://github.com/alexattia/myWiki/wiki/2.-Python#6-scikit-learn)
+
 ##3. [Javascript](https://github.com/alexattia/myWiki/wiki/3.-Javascript)
 
  A. [AngularJS](https://github.com/alexattia/myWiki/wiki/3.A.-AngularJS)
